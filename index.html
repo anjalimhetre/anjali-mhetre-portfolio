@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Anjali Mhetre — Computer Science Engineer focused on data analytics, business intelligence and software development.">
+<title>Anjali Mhetre | Data & Technology Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172238;--text:#f4f6fb;--muted:#aab5ca;--line:rgba(255,255,255,.11);--accent:#8b9cff;--mint:#75e0c1;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 82% 4%,rgba(100,116,255,.16),transparent 28%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--mint)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.9rem}.navlinks a:hover,.textlink:hover{color:var(--mint)}
+.hero{padding:105px 0 86px;display:grid;grid-template-columns:1.45fr .8fr;align-items:center;gap:60px;min-height:590px}
+.eyebrow{color:var(--mint);font-size:.78rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,6vw,5.3rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px}
+.gradient{background:linear-gradient(100deg,#fff 10%,#9daeff 58%,#79e2c5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}.primary{background:var(--mint);color:#07151a;border-color:var(--mint)}.btn:hover{transform:translateY(-2px)}.secondary:hover{border-color:var(--mint)}
+.hero-card{background:linear-gradient(145deg,rgba(139,156,255,.17),rgba(117,224,193,.07));border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 25px 70px rgba(0,0,0,.22)}
+.avatar{height:104px;width:104px;border-radius:28px;display:grid;place-items:center;font-size:2.1rem;font-weight:900;color:#10172a;background:linear-gradient(135deg,var(--mint),#9daeff);margin-bottom:25px}
+.stat{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.92rem}.stat strong{color:var(--text);text-align:right}
+section{padding:78px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.1;margin:8px 0}.section-note{color:var(--muted);max-width:480px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.panel,.project,.skill{background:var(--panel);border:1px solid var(--line);border-radius:20px}.panel{padding:28px}.panel p{color:var(--muted);margin:0}.focus-list{display:grid;gap:13px}.focus-item{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);margin-top:9px;flex:none}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:20px}.skill h3{margin:0 0 8px;font-size:1rem}.skill p{margin:0;color:var(--muted);font-size:.9rem}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{padding:25px;display:flex;flex-direction:column;min-height:245px;transition:.2s}.project:hover{transform:translateY(-4px);border-color:rgba(117,224,193,.5)}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.tag{font-size:.72rem;color:var(--mint);background:rgba(117,224,193,.1);padding:5px 9px;border-radius:999px}.project h3{font-size:1.25rem;margin:17px 0 8px}.project p{color:var(--muted);margin:0 0 18px}.tech{margin-top:auto;color:#c5cdef;font-size:.8rem}.project a{color:var(--mint);font-weight:750;font-size:.9rem;margin-top:14px}
+.timeline{display:grid;gap:16px}.timeline-item{padding:23px 25px;background:var(--panel);border:1px solid var(--line);border-radius:18px}.timeline-item h3{margin:0 0 3px}.meta{color:var(--mint);font-size:.86rem;font-weight:700}.timeline-item p{color:var(--muted);margin:9px 0 0}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.cert strong{display:block;margin-bottom:6px}.cert span{color:var(--muted);font-size:.88rem}
+.contact{background:linear-gradient(135deg,rgba(139,156,255,.13),rgba(117,224,193,.08));border:1px solid var(--line);border-radius:26px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:28px}.contact p{color:var(--muted);margin-bottom:0}.contact-links{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:18px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 60px;gap:35px}.hero-card{max-width:500px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:1fr 1fr}.navlinks{gap:12px;font-size:.8rem}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}nav{height:auto;min-height:66px;align-items:flex-start;padding:18px 0;flex-direction:column}.navlinks{width:100%;overflow-x:auto;padding-bottom:4px}.hero{padding-top:58px}section{padding:58px 0}.projects,.cert-grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.section-head{display:block}.contact{padding:26px;display:block}.contact-links{margin-top:22px}footer{display:block}footer span{display:block;margin-top:5px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">ANJALI<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+<div>
+<div class="eyebrow">Computer Science Engineer · Data & Technology</div>
+<h1>Turning data into <span class="gradient">clearer decisions.</span></h1>
+<p class="lead">Hi, I'm Anjali Mhetre. I work across data analytics and software development, using Python, SQL and visualization tools to explore problems, uncover insights and build practical digital solutions.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/anjali-mhetre22/" target="_blank" rel="noopener">LinkedIn profile ↗</a></div>
+</div>
+<aside class="hero-card">
+<div class="avatar">AM</div>
+<div class="eyebrow">A little about me</div>
+<div class="stat"><span>Focus</span><strong>Data & Business Analytics</strong></div>
+<div class="stat"><span>Core tools</span><strong>Python · SQL · Power BI</strong></div>
+<div class="stat"><span>Also interested in</span><strong>AI · Full Stack Development</strong></div>
+<div class="stat"><span>Based in</span><strong>Solapur, Maharashtra</strong></div>
+</aside>
+</section>
+
+<section id="about">
+<div class="section-head"><div><div class="eyebrow">01 / About</div><h2>Curious by nature.<br>Analytical by approach.</h2></div><p class="section-note">I enjoy combining technical thinking with practical problem-solving to create work that is useful, understandable and grounded in data.</p></div>
+<div class="about-grid">
+<div class="panel"><p>I’m a Computer Science and Engineering professional with hands-on exposure to analytics, dashboards, machine learning workflows and full-stack application development. My interests include transforming raw data into meaningful insights, communicating findings visually, and building tools that solve real-world problems.</p><br><p>I’m currently focused on opportunities in Data Analytics, Business Analytics and related technology roles, while continuing to grow my software engineering and AI skills.</p></div>
+<div class="panel"><div class="eyebrow">What I bring</div><div class="focus-list" style="margin-top:18px">
+<div class="focus-item"><span class="dot"></span><span>Data cleaning, exploration and analytical thinking</span></div>
+<div class="focus-item"><span class="dot"></span><span>SQL-based querying and Python workflows</span></div>
+<div class="focus-item"><span class="dot"></span><span>Dashboards and data storytelling</span></div>
+<div class="focus-item"><span class="dot"></span><span>Building and improving user-focused applications</span></div>
+</div></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head"><div><div class="eyebrow">02 / Skills</div><h2>Tools I work with.</h2></div><p class="section-note">A combination of analytics, programming and application development technologies.</p></div>
+<div class="skills">
+<div class="skill"><h3>Data & Analytics</h3><p>Data analysis · Data cleaning · EDA · Reporting · Business insights</p></div>
+<div class="skill"><h3>Programming</h3><p>Python · SQL · JavaScript · TypeScript</p></div>
+<div class="skill"><h3>Visualization</h3><p>Power BI · Tableau · Streamlit · Dashboard design</p></div>
+<div class="skill"><h3>Development</h3><p>React · Node.js · FastAPI · REST APIs</p></div>
+<div class="skill"><h3>Databases</h3><p>MySQL · PostgreSQL · MongoDB</p></div>
+<div class="skill"><h3>AI & ML</h3><p>Machine learning workflows · RAG · LLM integration</p></div>
+<div class="skill"><h3>Tools</h3><p>Git · GitHub · VS Code</p></div>
+<div class="skill"><h3>Working style</h3><p>Problem solving · Collaboration · Continuous learning</p></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>Projects with purpose.</h2></div><p class="section-note">A selection of analytics and software projects demonstrating how I approach practical challenges.</p></div>
+<div class="projects">
+<article class="project"><div class="project-top"><span class="tag">Featured · Analytics / ML</span><span>01</span></div><h3>AeroGuard Analytics</h3><p>A predictive maintenance analytics dashboard built around the NASA C-MAPSS turbofan engine dataset. Explores engine health, sensor behavior and remaining useful life predictions.</p><div class="tech">Python · Pandas · Scikit-learn · Extra Trees · Streamlit</div><a href="https://aeroguard-analytics-6vi9uhrxncd63wtcs4drtv.streamlit.app/" target="_blank" rel="noopener">View live dashboard ↗</a><a href="https://github.com/anjalimhetre/AeroGuard-Analytics" target="_blank" rel="noopener">GitHub repository ↗</a></article>
+<article class="project"><div class="project-top"><span class="tag">AI / Web application</span><span>02</span></div><h3>AI Resume ATS Checker & Tailor</h3><p>A resume improvement tool designed to compare resumes with job descriptions, identify keyword coverage and support tailored resume editing and export.</p><div class="tech">React · Next.js · TypeScript · AI integration</div></article>
+<article class="project"><div class="project-top"><span class="tag">Data Analytics</span><span>03</span></div><h3>Retail Sales Data Analysis</h3><p>Analyzed retail sales data to identify trends and communicate findings through visual dashboards and business-focused summaries.</p><div class="tech">Python · SQL · Tableau</div></article>
+<article class="project"><div class="project-top"><span class="tag">Full Stack</span><span>04</span></div><h3>Student Management System</h3><p>A web application for managing student information, with authentication and data visualization features.</p><div class="tech">React · Node.js · MySQL</div></article>
+<article class="project"><div class="project-top"><span class="tag">Healthcare / Full Stack</span><span>05</span></div><h3>Blood Bank Management System</h3><p>A management application concept focused on organizing blood bank information and supporting donor-related workflows.</p><div class="tech">Full-stack development · Database management</div></article>
+<article class="project"><div class="project-top"><span class="tag">Data Engineering</span><span>06</span></div><h3>Automated ETL & Reporting</h3><p>A data workflow project focused on extracting, transforming and preparing information for structured reporting and analysis.</p><div class="tech">Python · SQL · Data processing</div></article>
+</div>
+</section>
+
+<section id="experience">
+<div class="section-head"><div><div class="eyebrow">04 / Experience & learning</div><h2>Learning by building.</h2></div></div>
+<div class="timeline">
+<div class="timeline-item"><div class="meta">Internship · Full Stack Development</div><h3>Thiranex</h3><p>Joined as a Full Stack Development Intern, with a focus on learning through practical development work and real-world projects.</p></div>
+<div class="timeline-item"><div class="meta">Internship · Full Stack Development · 3 months</div><h3>Katare Informatics, Solapur</h3><p>Gained practical exposure to full-stack development and project implementation.</p></div>
+<div class="timeline-item"><div class="meta">Education</div><h3>B.Tech — Computer Science and Engineering</h3><p>Shree Siddheshwar Women’s College of Engineering, Solapur · Dr. Babasaheb Ambedkar Technological University.</p></div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="section-head"><div><div class="eyebrow">05 / Certifications</div><h2>Continuous learning.</h2></div></div>
+<div class="cert-grid">
+<div class="cert"><strong>Deloitte Australia — Data Analytics Job Simulation</strong><span>Forage · February 2026</span></div>
+<div class="cert"><strong>Quantium — Data Analytics Job Simulation</strong><span>Forage · Practical customer and commercial analytics</span></div>
+<div class="cert"><strong>AI Fluency for Students & Claude 101</strong><span>Anthropic · AI fundamentals and responsible AI learning</span></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact"><div><div class="eyebrow">06 / Contact</div><h2>Let’s connect.</h2><p>Interested in analytics, business intelligence and technology opportunities. Feel free to connect or explore my work.</p></div><div class="contact-links"><a class="btn primary" href="https://www.linkedin.com/in/anjali-mhetre22/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/anjalimhetre" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+</section>
+<footer><strong>ANJALI<span style="color:var(--mint)">.</span></strong><span>Designed to grow with every project · © 2026 Anjali Mhetre</span></footer>
+</div>
+</main>
+</body>
+</html>
